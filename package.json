@@ -1,0 +1,26 @@
+{
+  "name": "fundamentos-de-testes-rpv",
+  "version": "1.0.0",
+  "description": "🛒 E-commerce (Cálculo de Frete e Cupom)Regra de Negócio: O frete é R$ 20,00 fixo. Se a compra passar de R$ 300,00, o frete é grátis. Cupons de 10% não se aplicam ao valor do frete.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielvalmeida91/fundamentos-de-testes-rpv.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/danielvalmeida91/fundamentos-de-testes-rpv/issues"
+  },
+  "homepage": "https://github.com/danielvalmeida91/fundamentos-de-testes-rpv#readme",
+  "dependencies": {
+    "@types/node": "^25.3.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,17 +1,22 @@
 {
   "$schema": "https://www.schemastore.org/tsconfig",
-  "_version": "20.1.0",
+  "_version": "24.0.0",
+
   "compilerOptions": {
     "lib": [
-      "es2023",
-      "DOM"
+      "es2024",
+      "ESNext.Array",
+      "ESNext.Collection",
+      "ESNext.Error",
+      "ESNext.Iterator",
+      "ESNext.Promise"
     ],
-    "module": "commonjs",
-    "target": "es2022",
+    "module": "nodenext",
+    "target": "es2024",
+
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "moduleResolution": "node",
-    "outDir": "dist"
+    "moduleResolution": "node16"
   }
 }
